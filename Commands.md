@@ -1,9 +1,9 @@
 ### Election editing commands:
 <> denotes mandatory field, [] denotes optional field
 
-**/election addcandidate <name> [name]:** adds all enumerated candidates
+**`/election addcandidate <name> [name]`:** adds all enumerated candidates
 
-**/election removecandidate <name> [name]:** removes all enumerated candidates, or use keyword "all" to wipe the candidate list
+**`/election removecandidate <name> [name]`:** removes all enumerated candidates, or use keyword "all" to wipe the candidate list
 
 **/election setvotes <name> <amount>:** sets vote of candidate <name> to <amount>
 
