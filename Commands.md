@@ -18,7 +18,7 @@ Note: <> denotes mandatory field, [] denotes optional field
 
 **`/election removecandidate <name> [name]`** removes all enumerated candidates, or use keyword "all" to wipe the candidate list
 
-**`/election setvotes <name> <amount>`** sets vote of candidate <name> to <amount>
+**`/election setvotes <name> <amount>`** sets vote count of candidate <name> to <amount>
 
 **`/election start`** allows voting
 
